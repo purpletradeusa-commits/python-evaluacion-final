@@ -17,3 +17,4 @@ pytest
 
 ## Autor
 Tu nombre
+J. Guadalupe González Hernández
