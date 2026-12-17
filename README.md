@@ -6,7 +6,7 @@ Evaluacion final - AXITY Academia Java y Python
 
 Sistema web para gestionar clientes, vehiculos y operaciones de renta de una empresa de renta de vehiculos: disponibilidad, renta, devolucion y reportes basicos, con autenticacion mediante JWT.
 
-> **Estado de la entrega: base de datos, backend y frontend en Angular funcionales y probados manualmente. Pruebas unitarias automatizadas pendientes.** (ver la seccion *Pendientes y limitaciones*).
+> **Estado de la entrega: base de datos, backend y frontend en Angular funcionales y probados manualmente. Se ejecutaron 2 pruebas unitarias automatizadas con Maven (`RentaVehiculosApplicationTests` y `JwtServiceTest`).** (ver la seccion *Pendientes y limitaciones*).
 
 ---
 
@@ -30,19 +30,19 @@ Sistema web para gestionar clientes, vehiculos y operaciones de renta de una emp
 
 ```
 .
-â”œâ”€â”€ compose.yaml                # PostgreSQL 17 en Docker
-â”œâ”€â”€ database/
-â”‚   â”œâ”€â”€ ddl/01_schema.sql       # Estructura de la base de datos
-â”‚   â””â”€â”€ dml/02_data.sql         # Datos iniciales y de prueba
-â””â”€â”€ backend/                    # Proyecto Java / Maven
-    â””â”€â”€ src/main/java/com/axity/renta_vehiculos/
-        â”œâ”€â”€ controller/         # Endpoints REST
-        â”œâ”€â”€ service/            # Reglas de negocio
-        â”œâ”€â”€ repository/         # Acceso a datos (Spring Data JPA)
-        â”œâ”€â”€ model/              # Entidades JPA y enums
-        â”œâ”€â”€ dto/                # Objetos de entrada y salida de la API
-        â”œâ”€â”€ security/           # JWT y configuracion de seguridad
-        â””â”€â”€ exception/          # Manejo centralizado de errores
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ compose.yaml                # PostgreSQL 17 en Docker
+Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ database/
+Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ ddl/01_schema.sql       # Estructura de la base de datos
+Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ dml/02_data.sql         # Datos iniciales y de prueba
+Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ backend/                    # Proyecto Java / Maven
+    Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ src/main/java/com/axity/renta_vehiculos/
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ controller/         # Endpoints REST
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ service/            # Reglas de negocio
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ repository/         # Acceso a datos (Spring Data JPA)
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ model/              # Entidades JPA y enums
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ dto/                # Objetos de entrada y salida de la API
+        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ security/           # JWT y configuracion de seguridad
+        Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ exception/          # Manejo centralizado de errores
 ```
 
 ## 3. Configuracion
