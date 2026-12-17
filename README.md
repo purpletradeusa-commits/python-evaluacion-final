@@ -6,7 +6,7 @@ Evaluacion final - AXITY Academia Java y Python
 
 Sistema web para gestionar clientes, vehiculos y operaciones de renta de una empresa de renta de vehiculos: disponibilidad, renta, devolucion y reportes basicos, con autenticacion mediante JWT.
 
-> **Estado de la entrega:** la base de datos y el backend estan completos y probados. El frontend en Angular y las pruebas unitarias automatizadas **no estan terminados** (ver la seccion *Pendientes y limitaciones*).
+> **Estado de la entrega: base de datos, backend y frontend en Angular funcionales y probados manualmente. Pruebas unitarias automatizadas pendientes.** (ver la seccion *Pendientes y limitaciones*).
 
 ---
 
@@ -291,10 +291,10 @@ Invoke-RestMethod -Method Put -Uri http://localhost:8081/api/rentas/4/devolucion
 
 Lo que **no esta terminado o no funciona** en esta entrega:
 
-- **Frontend Angular:** pendiente. No hay interfaz web; el backend se prueba con los comandos de la seccion 10.
+- **- Frontend Angular implementado con login JWT, clientes, vehiculos, rentas, devoluciones y reportes. Se usa ChangeDetectorRef para refrescar tablas en Angular 22..
 - **Pruebas unitarias:** no se implementaron pruebas automatizadas. Las reglas de negocio se validaron manualmente.
 - **Clientes y vehiculos:** solo se pueden listar y crear; no hay edicion ni eliminacion.
-- **Categorias:** no hay endpoint para consultarlas; solo existen las 3 del DML.
+- **- Categorias: el frontend usa las 3 categorias iniciales (1=Economico, 2=Sedan, 3=SUV) porque no hay endpoint GET /api/categorias.
 - **Estado `CANCELLED`:** existe en la base de datos, pero ningun endpoint lo utiliza.
 - **Empleado:** no existe una entidad `Empleado` en Java; el empleado se identifica por su id numerico tomado del token.
 - **Version de Node:** en el equipo de desarrollo hay Node 26 y el examen recomienda Node 24 LTS.
@@ -310,3 +310,9 @@ Lo que **no esta terminado o no funciona** en esta entrega:
 - Validacion de datos de entrada y manejo centralizado de errores.
 - Base de datos relacional con archivos DDL y DML.
 - Control de versiones con Git y base de datos en Docker.
+
+## 13. Ejecucion del frontend (Angular 22)
+
+```powershell
+cd frontend
+npx ng serve --port 4200
