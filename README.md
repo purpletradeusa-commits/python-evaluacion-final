@@ -24,25 +24,35 @@ Sistema web para gestionar clientes, vehiculos y operaciones de renta de una emp
 | Base de datos | PostgreSQL 17 |
 | Contenedores | Docker / Docker Compose (solo para la base de datos) |
 | Lombok | Gestionado por Spring Boot |
+| Frontend | Angular 22.3.2 (standalone components) |
+| Node.js / npm | Node 26.13.0 / npm 11.20.0 |
 | Control de versiones | Git / GitHub |
 
 ## 2. Estructura del repositorio
 
 ```
+## 2. Estructura del repositorio
+
+```text
 .
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ compose.yaml                # PostgreSQL 17 en Docker
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ database/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ ddl/01_schema.sql       # Estructura de la base de datos
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ dml/02_data.sql         # Datos iniciales y de prueba
-Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ backend/                    # Proyecto Java / Maven
-    Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ src/main/java/com/axity/renta_vehiculos/
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ controller/         # Endpoints REST
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ service/            # Reglas de negocio
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ repository/         # Acceso a datos (Spring Data JPA)
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ model/              # Entidades JPA y enums
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ dto/                # Objetos de entrada y salida de la API
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ security/           # JWT y configuracion de seguridad
-        Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ exception/          # Manejo centralizado de errores
+|-- compose.yaml                    # PostgreSQL 17 en Docker
+|-- database/
+|   |-- ddl/01_schema.sql           # Estructura de la base de datos
+|   `-- dml/02_data.sql             # Datos iniciales y de prueba
+|-- backend/                        # Proyecto Java / Maven
+|   `-- src/main/java/com/axity/renta_vehiculos/
+|       |-- controller/             # Endpoints REST
+|       |-- service/                # Reglas de negocio
+|       |-- repository/             # Acceso a datos (Spring Data JPA)
+|       |-- model/                  # Entidades JPA y enums
+|       |-- dto/                    # Objetos de entrada y salida de la API
+|       |-- security/               # JWT y configuracion de seguridad
+|       `-- exception/              # Manejo centralizado de errores
+|-- frontend/                       # Proyecto Angular 22
+|   `-- src/app/                    # Componentes, servicios, guard e interceptor
+`-- docs/
+    `-- documentacion_tecnica.md    # Requerimientos, reglas y pseudocodigo
+```
 ```
 
 ## 3. Configuracion
