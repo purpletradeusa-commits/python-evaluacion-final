@@ -3,10 +3,12 @@ package com.axity.renta_vehiculos.controller;
 import com.axity.renta_vehiculos.dto.DevolucionRequest;
 import com.axity.renta_vehiculos.dto.RentaRequest;
 import com.axity.renta_vehiculos.dto.RentaResponse;
+import com.axity.renta_vehiculos.security.AuthUser;
 import com.axity.renta_vehiculos.service.RentaService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -37,8 +39,9 @@ public class RentaController {
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public RentaResponse crear(@Valid @RequestBody RentaRequest request) {
-        return rentaService.crear(request);
+    public RentaResponse crear(@Valid @RequestBody RentaRequest request,
+                               @AuthenticationPrincipal AuthUser usuario) {
+        return rentaService.crear(request, usuario.empleadoId());
     }
 
     @PutMapping("/{id}/devolucion")

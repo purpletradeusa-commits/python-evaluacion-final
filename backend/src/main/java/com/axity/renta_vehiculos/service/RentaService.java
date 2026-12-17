@@ -45,7 +45,7 @@ public class RentaService {
     }
 
     @Transactional
-    public RentaResponse crear(RentaRequest request) {
+    public RentaResponse crear(RentaRequest request, Long empleadoId) {
         if (request.fechaFin().isBefore(request.fechaInicio())) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST,
                     "La fecha de fin no puede ser anterior a la fecha de inicio");
@@ -73,7 +73,7 @@ public class RentaService {
         Renta renta = new Renta();
         renta.setCliente(cliente);
         renta.setVehiculo(vehiculo);
-        renta.setEmpleadoId(request.empleadoId());
+        renta.setEmpleadoId(empleadoId);
         renta.setFechaInicio(request.fechaInicio());
         renta.setFechaFin(request.fechaFin());
         renta.setTarifaAplicada(vehiculo.getTarifaDiaria());
