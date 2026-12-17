@@ -30,19 +30,19 @@ Sistema web para gestionar clientes, vehiculos y operaciones de renta de una emp
 
 ```
 .
-├── compose.yaml                # PostgreSQL 17 en Docker
-├── database/
-│   ├── ddl/01_schema.sql       # Estructura de la base de datos
-│   └── dml/02_data.sql         # Datos iniciales y de prueba
-└── backend/                    # Proyecto Java / Maven
-    └── src/main/java/com/axity/renta_vehiculos/
-        ├── controller/         # Endpoints REST
-        ├── service/            # Reglas de negocio
-        ├── repository/         # Acceso a datos (Spring Data JPA)
-        ├── model/              # Entidades JPA y enums
-        ├── dto/                # Objetos de entrada y salida de la API
-        ├── security/           # JWT y configuracion de seguridad
-        └── exception/          # Manejo centralizado de errores
+â”œâ”€â”€ compose.yaml                # PostgreSQL 17 en Docker
+â”œâ”€â”€ database/
+â”‚   â”œâ”€â”€ ddl/01_schema.sql       # Estructura de la base de datos
+â”‚   â””â”€â”€ dml/02_data.sql         # Datos iniciales y de prueba
+â””â”€â”€ backend/                    # Proyecto Java / Maven
+    â””â”€â”€ src/main/java/com/axity/renta_vehiculos/
+        â”œâ”€â”€ controller/         # Endpoints REST
+        â”œâ”€â”€ service/            # Reglas de negocio
+        â”œâ”€â”€ repository/         # Acceso a datos (Spring Data JPA)
+        â”œâ”€â”€ model/              # Entidades JPA y enums
+        â”œâ”€â”€ dto/                # Objetos de entrada y salida de la API
+        â”œâ”€â”€ security/           # JWT y configuracion de seguridad
+        â””â”€â”€ exception/          # Manejo centralizado de errores
 ```
 
 ## 3. Configuracion
